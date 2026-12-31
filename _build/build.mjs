@@ -250,9 +250,9 @@ const pages = [];
 // HOME
 {
   const featuredPrices = [
-    { label: "Single-page website", sub: "Responsive, contact form, basic SEO", price: PRICING.websites.plans[0].price, unit: "once-off" },
-    { label: "Business website", sub: "Up to 5 pages, SEO, analytics", price: PRICING.websites.plans[1].price, unit: "once-off" },
-    { label: "Online store", sub: "Up to 10 products, payments", price: PRICING.ecommerce.plans[0].price, unit: "+ R250 / month" },
+    { label: "Starter website", sub: "One page, timetable, WhatsApp button", price: PRICING.websites.plans[0].price, unit: "once-off" },
+    { label: "Standard website", sub: "Up to 5 pages, trial booking, SEO", price: PRICING.websites.plans[1].price, unit: "once-off" },
+    { label: "Online store", sub: "Up to 10 products, payments", price: PRICING.ecommerce.plans[0].price, unit: "+ R340 / month" },
     { label: "Logo package", sub: "3 concepts, vector files, guidelines", price: PRICING.branding.plans[0].price, unit: "once-off" },
   ];
   const body = `
@@ -349,7 +349,7 @@ ${ctaBand()}`;
     path: "/",
     file: "index.html",
     title: "Web Design, E-Commerce & IT in Cape Town | NSZ Group",
-    description: "Cape Town web studio building custom websites, online stores with PayFast, branding and IT for South African businesses. Websites from R1 500.",
+    description: "Cape Town web studio building custom websites, online stores with PayFast, branding and IT for South African businesses. Websites from R4 500.",
     nav: "/",
     body,
     schema: [faqLd(HOME_FAQS)],
@@ -567,7 +567,7 @@ ${ctaBand()}`;
     path: "/pricing/",
     file: "pricing/index.html",
     title: "Pricing in Rand: Websites, Stores & Design | NSZ Group",
-    description: "Published prices: websites from R1 500, online stores from R6 500, logos from R2 500, posters from R150 and social media management from R2 500 a month.",
+    description: "Published prices: websites from R4 500, online stores from R6 500, logos from R2 500, posters from R150 and social media management from R2 500 a month.",
     nav: "/pricing/",
     body,
     schema: [
@@ -618,7 +618,7 @@ ${ctaBand()}`;
     <h2>What we do</h2>
     <p>We design and build websites, online stores and web apps, and we set up the technology a business runs on: domains, hosting, business email, office networks and CCTV. Clients get one team and one point of contact for all of it.</p>
     <h2>How we build</h2>
-    <p>Every site is custom-built in clean HTML, CSS and JavaScript, so it loads fast and you own the code. When a project needs accounts, bookings or a database, we build on Supabase. Payments run through PayFast for South African customers or Stripe for international cards, and sites are deployed on Netlify or Vercel.</p>
+    <p>Every site is custom-built in clean HTML, CSS and JavaScript, so it loads fast. When a project needs accounts, bookings or a database, we build on Supabase. Payments run through PayFast for South African customers or Stripe for international cards, and sites are deployed on Netlify or Vercel.</p>
     <p>We use AI tools to speed up production, which keeps delivery fast and prices lower. Every design decision and every line that ships is still checked by a person.</p>
     <h2>Why local matters</h2>
     <p>We know the South African setup: PayFast, .co.za domains, POPIA-compliant contact forms and the business registration steps a new company needs. When you need us, we’re reachable by phone or WhatsApp during business hours.</p>
