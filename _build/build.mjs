@@ -257,23 +257,34 @@ const pages = [];
   ];
   const body = `
 <section class="hero">
-  <div class="wrap">
+  <div class="hero-bg" aria-hidden="true"><img src="/assets/hero/hero-bg.jpg" alt="" width="914" height="640" fetchpriority="high"></div>
+  <div class="wrap hero-inner">
     <p class="eyebrow hero-eyebrow">NSZ Group · Cape Town · Est. ${SITE.founded}</p>
     <h1 class="hero-scream">
       <span class="sr-only">NSZ Group builds </span>
       ${SERVICES.map((s, i) => `<a class="scream-line" href="/services/${s.slug}/"><span class="scream-idx" aria-hidden="true">0${i + 1}</span>${s.hero}</a>`).join("\n      ")}
       <span class="hero-tail">For South African businesses.</span>
     </h1>
-  </div>
-  <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="lead">We design and build websites and web apps, build online stores with PayFast checkout, design brands, and set up hosting, email, networks and CCTV. One team, published prices.</p>
+      <p class="lead">Build your brand. Grow your business with modern web solutions, reliable IT support and professional security systems.</p>
       <div class="actions">
         <a class="btn btn-primary" href="/contact/">Get a quote ${arrow}</a>
-        <a class="btn btn-secondary" href="${SITE.whatsapp}" rel="noopener">WhatsApp ${SITE.phoneDisplay}</a>
+        <a class="btn btn-secondary" href="/services/">Explore our services ${arrow}</a>
       </div>
     </div>
-    <aside class="price-panel" aria-labelledby="pp-title">
+    <ul class="hero-strip">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>Modern<br>Web Solutions</span></li>
+      <li class="hide-sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17.5" cy="20" r="1.2"/></svg><span>E-Commerce<br>Platforms</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>IT Support &amp;<br>CCTV Solutions</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span>Trusted<br>Partnerships</span></li>
+    </ul>
+    <a class="scroll-cue" href="#services"><span class="mouse" aria-hidden="true"></span><span>Scroll to explore</span></a>
+  </div>
+</section>
+
+<section class="section price-band" aria-label="Published prices">
+  <div class="wrap">
+        <aside class="price-panel" aria-labelledby="pp-title">
       <h2 id="pp-title" class="panel-title">Published prices</h2>
       <dl class="price-rows">
         ${featuredPrices.map((r) => `<div class="price-row"><dt>${r.label}<span>${r.sub}</span></dt><dd>${rand(r.price)}<small>${r.unit}</small></dd></div>`).join("")}
@@ -283,7 +294,7 @@ const pages = [];
   </div>
 </section>
 
-<section class="section" aria-labelledby="services-title">
+<section class="section" id="services" aria-labelledby="services-title">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Services</p>
