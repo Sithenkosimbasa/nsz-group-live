@@ -106,6 +106,17 @@ function ctaBand(heading = "Tell us what you’re building.", text = "Send a few
 </section>`;
 }
 
+function socialDock() {
+  return `<aside class="social-dock" id="social-dock" aria-label="Contact NSZ Group">
+  <ul class="dock-list">
+    <li style="--i:0"><a class="dock-item dock-wa" href="${SITE.whatsapp}" rel="noopener" target="_blank"><span class="dock-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.6-4.1A8 8 0 1 1 20 11.5z"/></svg></span><span class="dock-label">WhatsApp</span></a></li>
+    <li style="--i:1"><a class="dock-item dock-ig" href="${SITE.instagram}" rel="noopener" target="_blank"><span class="dock-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></span><span class="dock-label">Instagram</span></a></li>
+    <li style="--i:2"><a class="dock-item dock-mail" href="mailto:${SITE.email}"><span class="dock-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span class="dock-label">Email</span></a></li>
+  </ul>
+</aside>
+<script src="/assets/js/dock.js" defer></script>`;
+}
+
 function footer() {
   return `<footer class="site-footer">
   <div class="wrap">
@@ -187,6 +198,7 @@ ${header(nav)}
 ${body}
 </main>
 ${footer()}
+${socialDock()}
 ${scripts}
 </body>
 </html>
