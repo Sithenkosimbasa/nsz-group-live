@@ -2,7 +2,7 @@
 
 > NSZ Group is a Cape Town web and IT studio building custom websites, online stores with PayFast and Stripe, branding and IT systems for South African businesses.
 
-Source: https://nszgroup.co.za/ · Last updated: 2026-10-10 · All prices in South African Rand (ZAR).
+Source: https://nszgroup.co.za/ · Last updated: 2026-12-31 · All prices in South African Rand (ZAR).
 
 ## Company facts
 - Legal name: NSZ Group (Pty) Ltd
@@ -27,7 +27,7 @@ We design and build fast, mobile-first websites, from a one-page site that gets 
 - Single-page and multi-page sites
 - Contact forms and WhatsApp click-to-chat
 - On-page SEO set up from day one
-- Google Analytics setup (Business Website and up)
+- Google Analytics setup (Standard and up)
 
 **Web apps**
 - User accounts and sign-in with Supabase
@@ -43,9 +43,8 @@ We design and build fast, mobile-first websites, from a one-page site that gets 
 **Launch & handover**
 - Deployed on Netlify or Vercel with HTTPS
 - Tested on phone, tablet and desktop
-- Code you own, never a locked-in page builder
 
-Pricing: From R1 500. See the price list below.
+Pricing: From R4 500. See the price list below.
 
 ### E-Commerce
 URL: https://nszgroup.co.za/services/ecommerce/
@@ -125,18 +124,27 @@ Custom, responsive websites. Once-off prices; hosting can be added.
 
 | Package | Price | Billing | Best for | Includes |
 |---|---|---|---|---|
-| Single Page | R1 500 | once-off | Ideal for startups and freelancers | 1-page responsive website; Contact form; Basic SEO setup; Mobile optimised |
-| Business Website | R4 500 | once-off | For growing businesses | Up to 5 pages; Contact form and newsletter signup; SEO optimisation; Google Analytics setup; 3 months free maintenance |
-| Premium Website | R8 500 | once-off | For established businesses | Unlimited pages; Advanced contact forms; Advanced SEO and analytics; CMS integration; 6 months free maintenance; Performance optimisation |
+| Starter | R4 500 | once-off | One page that gets you found | 1-page responsive website; Timetable, prices and WhatsApp button; Map and contact form; Mobile optimised; Basic SEO setup |
+| Standard | R8 500 | once-off | For growing gyms and businesses | Up to 5 pages; Timetable, memberships and coach profiles; Trial booking form; Google Business setup; SEO optimisation |
+| Booking | R14 000 | once-off | For businesses that take bookings and payments | Everything in Standard; Online trial booking; Online payments (PayFast or Stripe); Reminders and lead capture to WhatsApp; Advanced SEO and analytics; CMS integration |
+
+### Email packages
+Business email on your own domain with unlimited mailboxes. Monthly fees include hosting, email and maintenance. Clients pay their own .co.za domain renewal each year. Any website package can be combined with any email package.
+
+| Package | Price | Billing | Best for | Includes |
+|---|---|---|---|---|
+| NSZ Solo Mail | R340 | per month | One domain | 1 domain; Unlimited mailboxes; Hosting and maintenance included |
+| NSZ Duo Mail | R370 | per month | Two domains | 2 domains; Unlimited mailboxes; Hosting and maintenance included |
+| NSZ Trio Mail | R400 | per month | Three domains | 3 domains; Unlimited mailboxes; Hosting and maintenance included |
 
 ### E-Commerce
 Online stores with payment integration. Once-off build plus monthly hosting.
 
 | Package | Price | Billing | Best for | Includes |
 |---|---|---|---|---|
-| Starter Store | R6 500 | once-off + R250/month hosting | Perfect for getting started | Up to 10 products; Payment integration; Basic inventory management; Mobile responsive |
-| Business Store | R12 500 | once-off + R450/month hosting | For growing online businesses | Unlimited products; Advanced payment options; Inventory and order management; Customer accounts; Basic analytics dashboard |
-| Enterprise Store | R25 000 | once-off + custom hosting | For enterprise solutions | Everything in Business Store; Multi-vendor marketplace; Advanced analytics and reporting; Custom integrations; 24/7 premium support; SLA guarantee |
+| Starter Store | R6 500 | once-off + R340/month | Perfect for getting started | Up to 10 products; Payment integration; Basic inventory management; Mobile responsive |
+| Business Store | R12 500 | once-off + R370/month | For growing online businesses | Unlimited products; Advanced payment options; Inventory and order management; Customer accounts; Basic analytics dashboard |
+| Enterprise Store | R25 000 | once-off + from R400/month | For enterprise solutions | Everything in Business Store; Multi-vendor marketplace; Advanced analytics and reporting; Custom integrations; 24/7 premium support; SLA guarantee |
 
 ### Logo & Branding
 From a logo on its own to a full brand identity or rebrand.
@@ -196,7 +204,7 @@ Custom web apps are quoted per project. Networking and CCTV are quoted after a s
 NSZ Group is a Cape Town web and IT studio. We design and build websites and web apps, build online stores with PayFast or Stripe checkout, design logos, posters and social media content, and set up hosting, domains, business email, office networks and CCTV for South African businesses.
 
 **How much does a website cost?**
-A single-page website is R1 500, a business website of up to five pages is R4 500, and a premium website with unlimited pages is R8 500, all once-off. Online stores start at R6 500 plus R250 a month for hosting.
+A Starter website, one page, is R4 500, a Standard website of up to five pages is R8 500, and a Booking website with online trial booking and payments is R14 000, all once-off. Online stores start at R6 500 plus R340 a month for hosting, maintenance and email.
 
 **How long does a website take?**
 Most small sites take days rather than months. We confirm a fixed timeline in writing with your quote, based on the number of pages and features.
@@ -208,16 +216,13 @@ No. We are based in Cape Town and work with businesses across South Africa remot
 Fill in the form on our contact page, WhatsApp us on 063 437 1374, or email nszgroupbussines@gmail.com. We usually reply within one business day.
 
 **How much does a website cost?**
-A single-page website is R1 500 once-off. A business website of up to five pages is R4 500, and a premium website with unlimited pages and CMS integration is R8 500. Web apps with accounts, bookings or dashboards are quoted per project.
-
-**Do I own my website’s code?**
-Yes. Every site is custom-built and the files are handed over to you, so you are never locked into a page builder or a platform subscription to keep your site online.
+A Starter website, one page, is R4 500 once-off. A Standard website of up to five pages is R8 500. A Booking website with online trial booking and payments is R14 000, also once-off. Web apps with accounts, bookings or dashboards are quoted per project.
 
 **Will my website work on phones?**
 Yes. Every site is designed mobile-first and tested on phone, tablet and desktop before launch.
 
 **How much does an online store cost?**
-A Starter Store with up to 10 products is R6 500 once-off plus R250 a month for hosting. A Business Store with unlimited products and customer accounts is R12 500 plus R450 a month. Enterprise stores with multi-vendor marketplaces are R25 000 with custom hosting.
+A Starter Store with up to 10 products is R6 500 once-off plus R340 a month for hosting, maintenance and email. A Business Store with unlimited products and customer accounts is R12 500 plus R370 a month. Enterprise stores with multi-vendor marketplaces are R25 000 plus from R400 a month.
 
 **Which payment gateways do you integrate?**
 PayFast for South African payments, including card and instant EFT, and Stripe for international card payments.
